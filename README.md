@@ -1,0 +1,2 @@
+# nhc-claims-voucher-intake
+Kennesaw State University MS IT Capstone Team 1 special claims and voucher intake project for NHC
